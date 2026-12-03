@@ -1,0 +1,34 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 280px;
+    min-height: 190px;
+    padding: 28px;       /* Increased from 20px for extra inner breathing room */
+    margin: 16px;        /* Increased from 10px for wider spacing between cards */
+    border: 1px solid #b8c2cc;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: #1f2933;
+}
+
+.card p {
+    margin: 0;
+    line-height: 1.5;
+    color: #4a5568;
+}
